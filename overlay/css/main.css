@@ -1,4 +1,3 @@
-/* https://gist.github.com/ZachSaucier/8295d9dc926d7064ff0d4f3f04b35b55 */
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&family=Roboto+Mono&display=swap");
 
 html {
@@ -39,6 +38,7 @@ iframe {
 /* Apply to body inside iframes to remove border, use standard background color. */
 .no-margin {
   margin: 0;
+  overflow: hidden;
 }
 
 /* keep main overlay items from shifting with window size */
@@ -88,12 +88,26 @@ iframe {
 
 .rotating-container {
   position: relative;
+  overflow: hidden;
 }
 
 .rotating-content {
   position: absolute;
+  overflow: hidden;
   transition: opacity 0.75s ease-in-out;
   opacity: 0;
+}
+
+.rotating-scroll {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.rotating-scroll::-webkit-scrollbar {
+  display: none;
 }
 
 .size-fill {
@@ -210,4 +224,4 @@ iframe {
 .size-tf-paradigms {
   width: 1200px;
   height: 200px;
-}
+}

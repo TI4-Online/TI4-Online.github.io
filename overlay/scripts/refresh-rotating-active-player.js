@@ -43,6 +43,7 @@ class RotatingActivePlayer {
 
     this._lastIndex = undefined;
     this._lastTable = undefined;
+    this._autoScroll = new RotatingAutoScroll();
 
     this._table1.style.opacity = 1;
 
@@ -244,6 +245,7 @@ class RotatingActivePlayer {
       table.style.opacity = 1;
     }
     this._lastTable = table;
+    this._autoScroll.setActive(table);
   }
 }
 

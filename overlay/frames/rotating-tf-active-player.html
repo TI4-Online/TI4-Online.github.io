@@ -9,6 +9,7 @@
   <script src="/overlay/scripts/image-util.js"></script>
   <script src="/overlay/scripts/draw-player-resources.js"></script>
   <script src="/overlay/scripts/game-data-util.js"></script>
+  <script src="/overlay/scripts/rotating-auto-scroll.js"></script>
   <script src="/overlay/scripts/refresh-rotating-tf-active-player.js"></script>
   <script src="/overlay/scripts/game-data-refresh.js"></script>
 </head>
@@ -19,20 +20,22 @@
     <!-- copy 1 -->
     <!------------>
     <div class="size-tf-rotating rotating-content" id="rotating-1">
-      <table class="size-tf-rotating technology">
-        <tr>
-          <th class="tech-header">PLAYER</th>
-        </tr>
-        <tr>
-          <td class="tf-column">
-            <div class="tf-abilities-content"></div>
-            <div class="tf-unit-upgrades-content"></div>
-            <div class="tf-genomes-content"></div>
-            <div class="tf-paradigms-content"></div>
-            <div class="tf-relics-content"></div>
-          </td>
-        </tr>
-      </table>
+      <div class="rotating-scroll">
+        <table class="size-tf-rotating technology">
+          <tr>
+            <th class="tech-header">PLAYER</th>
+          </tr>
+          <tr>
+            <td class="tf-column" style="padding-bottom: 160px;">
+              <div class="tf-abilities-content"></div>
+              <div class="tf-unit-upgrades-content"></div>
+              <div class="tf-genomes-content"></div>
+              <div class="tf-paradigms-content"></div>
+              <div class="tf-relics-content"></div>
+            </td>
+          </tr>
+        </table>
+      </div>
       <div class="resources player-resources-aspect-ratio-bottom">
         <canvas class="resources-canvas" width="0" height="0"></canvas>
       </div>
@@ -42,20 +45,22 @@
     <!-- copy 2 -->
     <!------------>
     <div class="size-tf-rotating rotating-content" id="rotating-2">
-      <table class="size-tf-rotating technology">
-        <tr>
-          <th class="tech-header">PLAYER</th>
-        </tr>
-        <tr>
-          <td class="tf-column">
-            <div class="tf-abilities-content"></div>
-            <div class="tf-unit-upgrades-content"></div>
-            <div class="tf-genomes-content"></div>
-            <div class="tf-paradigms-content"></div>
-            <div class="tf-relics-content"></div>
-          </td>
-        </tr>
-      </table>
+      <div class="rotating-scroll">
+        <table class="size-tf-rotating technology">
+          <tr>
+            <th class="tech-header">PLAYER</th>
+          </tr>
+          <tr>
+            <td class="tf-column" style="padding-bottom: 160px;">
+              <div class="tf-abilities-content"></div>
+              <div class="tf-unit-upgrades-content"></div>
+              <div class="tf-genomes-content"></div>
+              <div class="tf-paradigms-content"></div>
+              <div class="tf-relics-content"></div>
+            </td>
+          </tr>
+        </table>
+      </div>
       <div class="resources player-resources-aspect-ratio-bottom">
         <canvas class="resources-canvas" width="0" height="0"></canvas>
       </div>

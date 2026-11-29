@@ -8,6 +8,7 @@
     <script src="/overlay/scripts/image-util.js"></script>
     <script src="/overlay/scripts/draw-player-resources.js"></script>
     <script src="/overlay/scripts/game-data-util.js"></script>
+    <script src="/overlay/scripts/rotating-auto-scroll.js"></script>
     <script src="/overlay/scripts/refresh-rotating-active-player.js"></script>
     <script src="/overlay/scripts/game-data-refresh.js"></script>
   </head>
@@ -17,17 +18,19 @@
       <!-- copy 1 -->
       <!------------>
       <div class="size-rotating rotating-content" id="rotating-1">
-        <table class="size-rotating technology">
-          <tr>
-            <th class="tech-header">PLAYER</th>
-          </tr>
-          <tr>
-            <td class="tech-column">TECH</td>
-          </tr>
-          <tr>
-            <td class="relics-content" style="padding-top: 8px; padding-bottom: 160px;"></td>
-          </tr>
-        </table>
+        <div class="rotating-scroll">
+          <table class="size-rotating technology">
+            <tr>
+              <th class="tech-header">PLAYER</th>
+            </tr>
+            <tr>
+              <td class="tech-column">TECH</td>
+            </tr>
+            <tr>
+              <td class="relics-content" style="padding-top: 8px; padding-bottom: 160px;"></td>
+            </tr>
+          </table>
+        </div>
         <div class="resources player-resources-aspect-ratio-bottom" style="z-index: 10; background-color: #222222;">
           <canvas class="resources-canvas" width="0" height="0"></canvas>
         </div>
@@ -37,17 +40,19 @@
       <!-- copy 2 -->
       <!------------>
       <div class="size-rotating rotating-content" id="rotating-2">
-        <table class="size-rotating technology">
-          <tr>
-            <th class="tech-header">PLAYER</th>
-          </tr>
-          <tr>
-            <td class="tech-column">TECH</td>
-          </tr>
-          <tr>
-            <td class="relics-content" style="padding-top: 8px; padding-bottom: 160px;"></td>
-          </tr>
-        </table>
+        <div class="rotating-scroll">
+          <table class="size-rotating technology">
+            <tr>
+              <th class="tech-header">PLAYER</th>
+            </tr>
+            <tr>
+              <td class="tech-column">TECH</td>
+            </tr>
+            <tr>
+              <td class="relics-content" style="padding-top: 8px; padding-bottom: 160px;"></td>
+            </tr>
+          </table>
+        </div>
         <div class="resources player-resources-aspect-ratio-bottom" style="z-index: 10; background-color: #222222;">
           <canvas class="resources-canvas" width="0" height="0"></canvas>
         </div>
